@@ -1,0 +1,9 @@
+faiss-cpu
+sentence-transformers
+groq
+requests
+pandas
+numpy
+networkx
+streamlit
+plotly
