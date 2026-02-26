@@ -105,8 +105,3 @@ docker run -p 8501:8501 kg-rag
 | `final_answer` | Synthesized response with citations |
 
 ---
-
-## Resume bullets
-
-> Built a LangChain-style agentic RAG over 100+ arXiv papers using FAISS (300+ chunks) and NetworkX knowledge graph (500+ nodes); containerized with Docker.
-> Automated multi-hop graph traversal and cross-paper comparison using Groq LLaMA-3.1-8B, reducing literature review time by 95%.
